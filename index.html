@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Aim Trainer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="game-area">
+        <div id="ui">
+            Счет: <span id="score">0</span> | Точность: <span id="accuracy-display">100%</span>
+        </div>
+        
+        <div id="target"></div>
+        
+        <div id="controls">
+            <div class="control-group">
+                <button id="music-btn">🎵 Музыка</button>
+                <div class="volume-container">
+                    Громкость: 
+                    <input type="range" id="volume-slider" min="0" max="1" step="0.1" value="0.5">
+                </div>
+            </div>
+            
+            <div id="weapon-selector">
+                <img src="assets/bat.png" onclick="setWeapon('bat.png')">
+                <img src="assets/pistol.png" onclick="setWeapon('pistol.png')">
+                <img src="assets/shotgun.png" onclick="setWeapon('shotgun.png')">
+                <img src="assets/pan.png" onclick="setWeapon('pan.png')">
+                <img src="assets/fist.png" onclick="setWeapon('fist.png')">
+                <img src="assets/fart_icon.png" onclick="setWeapon('fart_icon.png')">
+            </div>
+        </div>
+    </div>
+
+    <img id="custom-cursor" src="assets/bat.png">
+    <audio id="bg-music" src="assets/music.mp3" loop></audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
